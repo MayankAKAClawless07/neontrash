@@ -1,0 +1,27 @@
+# Node modules
+frontend/node_modules/
+# Build output
+frontend/dist/
+# Environment
+frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IntelliJ / VSCode
+.idea/
+.vscode/
+
+# Java build
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Gradle or Maven caches
+.gradle/
+.mvn/
